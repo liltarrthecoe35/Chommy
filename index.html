@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story 🌸 | วันครบรอบของเรา</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= หน้า 1: หน้าเริ่มต้นทายชื่อ ================= -->
+  <section id="page1" class="page active hero-bg">
+    <div class="split-container">
+      <!-- ฝั่งซ้าย: ข้อความเริ่มต้น -->
+      <div class="intro-text">
+        <h1><span>Anniversary Wrapped</span></h1>
+        <p>
+          Hello I know u read this na. this is my idea na.  I want to say I always love u since we met and I will always love u more. I hope we will be together forever naka. I love u so much naka. Happy anniversary naka.
+        </p>
+      </div>
+
+      <!-- ฝั่งขวา: กล่องพิมพ์คำตอบ -->
+      <div class="glass-card input-box">
+        <h2>Type the correct answer<br><span>What is your boyfriend's name?</span></h2>
+        <input type="text" id="nameInput" placeholder="Type the name here..." autocomplete="off">
+        <button class="btn-primary" onclick="checkName()">Confirm Answer →</button>
+        <p id="nameFeedback" class="feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= หน้า 2: คำถาม Fun Fact 3 ข้อ ================= -->
+  <section id="page2" class="page soft-bg">
+    <div class="quiz-wrapper">
+      <div class="section-header">
+        <h2>Fun fact about your bf</h2>
+      </div>
+
+      <div id="funFactForm" class="quiz-list">
+        <!-- ข้อ 1 -->
+        <div class="quiz-card">
+          <h3>What is the first thing your bf bought for you when you started being his gf?</h3>
+          <div class="options">
+            <label><input type="radio" name="q1" value="wrong"> Hooplife socks</label>
+            <label><input type="radio" name="q1" value="correct"> Jelly cat ,Bouquet</label>
+            <label><input type="radio" name="q1" value="wrong"> Pairs of Jean </label>
+          </div>
+        </div>
+
+        <!-- ข้อ 2 -->
+        <div class="quiz-card">
+          <h3>Who is my fav artist?</h3>
+          <div class="options">
+            <label><input type="radio" name="q2" value="wrong"> Esdeekid</label>
+            <label><input type="radio" name="q2" value="correct"> Don toliver</label>
+            <label><input type="radio" name="q2" value="wrong"> Travis Scott</label>
+          </div>
+        </div>
+
+        <!-- ข้อ 3 -->
+        <div class="quiz-card">
+          <h3>3. Where is our first topic that we talked about?</h3>
+          <div class="options">
+            <label><input type="radio" name="q3" value="wrong"> KKU Amateur</label>
+            <label><input type="radio" name="q3" value="wrong"> Boardgame</label>
+            <label><input type="radio" name="q3" value="correct"> Green Hoodie</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-actions">
+        <button class="btn-primary" onclick="checkFunFacts()">Check Answers...</button>
+        <p id="funFactFeedback" class="feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= หน้า 3: Quiz ทายรูปความทรงจำ ================= -->
+  <section id="page3" class="page hero-bg">
+    <div class="quiz-wrapper">
+      <div class="section-header">
+        <h2>Photo Quiz</h2>
+        <p>Do you remember where we took these photos?</p>
+      </div>
+
+      <div class="photo-quiz-grid">
+        <!-- ทายรูป 1 -->
+        <div class="quiz-card photo-card">
+          <img src="images/pic1.JPG" alt="รูปทาย 1">
+          <h3>What moment is this photo capturing?</h3>
+          <div class="options">
+            <label><input type="radio" name="pq1" value="correct"> Ubolratana Dam</label>
+            <label><input type="radio" name="pq1" value="wrong"> Phuphamarn</label>
+            <label><input type="radio" name="pq1" value="wrong"> Sf Cinema</label>
+          </div>
+        </div>
+
+        <!-- ทายรูป 2 -->
+        <div class="quiz-card photo-card">
+          <img src="images/pic2.JPG" alt="รูปทาย 2">
+          <h3>What moment is this photo capturing?</h3>
+          <div class="options">
+            <label><input type="radio" name="pq2" value="wrong"> Phuphamarn</label>
+            <label><input type="radio" name="pq2" value="correct"> Chieng Nuea Fest</label>
+            <label><input type="radio" name="pq2" value="wrong"> TonTarn Market</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="quiz-actions">
+        <button class="btn-primary" onclick="checkPhotoQuiz()">Check Answers...</button>
+        <p id="photoQuizFeedback" class="feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= หน้า 4: สไลด์โชว์ + นาฬิกานับเวลา + กล่องของขวัญ ================= -->
+  <section id="page4" class="page timeline-page">
+    <!-- Title Box นาฬิกานับเวลาตั้งแต่ 25/12/2568 18:03 น. -->
+    <header class="timer-header">
+      <div class="timer-box">
+        <p class="timer-title">"The time we've been together since December 25, 2025, at 6:03 PM."</p>
+        <div class="timer-display" id="timerDisplay">
+          <div><span id="days">0</span><small>Day</small></div>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <div><span id="minutes">00</span><small>Minutes</small></div>
+          <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+        <p class="scroll-hint">Scroll down to view our memories ↓</p>
+      </div>
+    </header>
+
+    <!-- สไลด์ที่ 1: รูปตรงกลาง + ข้อความด้านล่างชิดขวา -->
+    <div class="memory-slide reveal">
+      <div class="layout-center">
+        <img src="images/pic3.JPG" alt="รูปที่ 1">
+        <p class="caption-right">
+          This is the first photo after we took together. I still remember that day vividly, It was the beginning of our beautiful journey together.
+        </p>
+      </div>
+    </div>
+
+    <!-- สไลด์ที่ 2: รูปฝั่งซ้าย + ข้อความฝั่งขวา -->
+    <div class="memory-slide reveal">
+      <div class="layout-row">
+        <img src="images/pic4.JPG" alt="รูปที่ 2">
+        <div class="text-side">
+          <h3>Our First time Sri-Tarn Festival</h3>
+          <p>
+            At that moment, I realized when you holding my hand lead me to the new things I never see . I felt so happy that i having you by my side.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- สไลด์ที่ 3: รูปฝั่งขวา + ข้อความฝั่งซ้าย -->
+    <div class="memory-slide reveal">
+      <div class="layout-row reverse">
+        <img src="images/pic5.JPG" alt="รูปที่ 3">
+        <div class="text-side text-left">
+          <h3>My Birthday</h3>
+          <p>
+            U must think 'Why you so quite? in your birthday?' I just keep remembering that moment how we laugh how we happy together and I so Greatful that I having you" 
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- สไลด์ที่ 4: รูปตรงกลาง + ข้อความด้านล่าง -->
+    <div class="memory-slide reveal">
+      <div class="layout-center">
+        <img src="images/pic6.JPG" alt="รูปสุดท้าย">
+        <p class="caption-center">
+          Happy anniversary naa. I hope we can stay together for a long time. I love you so much and I will always love you more. 
+        </p>
+      </div>
+    </div>
+
+    <!-- สไลด์ที่ 5 (ล่างสุด): กล่องของขวัญซ่อนลิงก์ YouTube -->
+    <div class="memory-slide reveal">
+      <div class="gift-section">
+        <h3>Gift For You</h3>
+        <p class="gift-subtitle">Click the gift box to open!</p>
+
+        <!-- ตัวกล่องของขวัญ (คลิกเพื่อเปิด) -->
+        <div class="gift-box" id="giftBox" onclick="openGift()">
+          <div class="gift-lid">
+            <div class="gift-bow"></div>
+          </div>
+          <div class="gift-body">
+            <div class="gift-ribbon-v"></div>
+          </div>
+        </div>
+
+        <!-- สิ่งที่ซ่อนอยู่ (จะโผล่ขึ้นมาเมื่อเปิดกล่อง) -->
+        <div class="gift-reveal" id="giftReveal">
+          <p>I have a special video I want you to watch</p>
+          <!-- เปลี่ยนลิงก์ YouTube ตรง href="" ได้เลย -->
+          <a href="https://www.youtube.com/watch?v=DXoIxNIWLBI&list=RDDXoIxNIWLBI&start_radio=1" target="_blank" class="btn-primary youtube-btn">
+          </a>
+        </div> 
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
